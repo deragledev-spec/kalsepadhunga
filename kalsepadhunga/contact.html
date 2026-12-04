@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3efff" />
+
+    <title>Contact Us | KalSePadhunga</title>
+    <meta
+      name="description"
+      content="Contact KalSePadhunga with questions, feedback, feature suggestions, or reports about JKBOSE previous-year question paper links."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="author" content="Kaushal" />
+    <meta name="application-name" content="KalSePadhunga" />
+
+    <link rel="canonical" href="https://kalsepadhunga.netlify.app/contact.html" />
+        <!-- Favicons -->
+    <link rel="icon" href="assets/favicon_io/favicon.ico" sizes="any">
+    <link
+        rel="icon"
+        type="image/png"
+        sizes="16x16"
+        href="assets/favicon_io/favicon-16x16.png"
+    >
+    <link
+        rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="assets/favicon_io/favicon-32x32.png"
+    >
+    <link
+        rel="apple-touch-icon"
+        sizes="180x180"
+        href="assets/favicon_io/apple-touch-icon.png"
+    />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact Us | KalSePadhunga" />
+    <meta
+      property="og:description"
+      content="Have a question, suggestion, or found an issue? Get in touch with KalSePadhunga."
+    />
+    <meta property="og:url" content="https://kalsepadhunga.netlify.app/contact.html" />
+    <meta property="og:site_name" content="KalSePadhunga" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Contact Us | KalSePadhunga" />
+    <meta
+      name="twitter:description"
+      content="Questions, feedback, feature ideas, or an issue to report? Contact KalSePadhunga."
+    />
+
+    <!-- Shared application styles -->
+    <link rel="stylesheet" href="css/theme/defaultTheme.css" />
+    <link rel="stylesheet" href="css/theme/blackTheme.css" />
+    <link rel="stylesheet" href="css/base/variables.css" />
+    <link rel="stylesheet" href="css/base/utils.css" />
+    <link rel="stylesheet" href="css/base/base.css" />
+    <link rel="stylesheet" href="css/main.css" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Contact page styles -->
+    <link rel="stylesheet" href="css/pages/contact.css" />
+
+    <!-- About page styles -->
+    <link rel="stylesheet" href="css/pages/about.css" />
+
+    <!-- Privacy page styles -->
+    <link rel="stylesheet" href="css/pages/privacyPage.css" />
+
+    <!-- Study page -->
+    <link rel="stylesheet" href="css/pages/studypage.css">
+
+    <!-- email js config -->
+     <script
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+    </script>
+    
+  </head>
+
+  <body class="contact-page">
+
+    <!-- initilizing theme  -->
+     <script>
+      (function () {
+        // setting saved theme 
+        const savedTheme = localStorage.getItem("kalsepadhunga-theme");
+        console.log(savedTheme)
+        if (savedTheme) {
+          const theme = JSON.parse(savedTheme);
+          if (theme && typeof theme.className === "string"){
+            // Remove any previously applied theme classes
+            document.body.classList.remove("theme-black");
+    
+            // Apply saved theme before the UI renders
+            if (theme.className) {
+              document.body.classList.add(theme.className);
+            }
+          }
+        }
+      }) ();
+    </script>
+
+
+    <header class="contact-header">
+      <a class="contact-back" href="/" aria-label="Back to home">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="m15 18-6-6 6-6"></path>
+        </svg>
+      </a>
+
+      <a href="/" class="study-brand" aria-label="KalSePadhunga Home">
+        <span class="brand-mark">
+            <img
+                src="assets/favicon_io/android-chrome-192x192.png"
+                alt="KalSePadhunga Logo"
+                width="32"
+                height="32" 
+            />
+        </span>
+        <span>KalSePadhunga</span>
+      </a>
+
+      <span class="contact-header-label">CONTACT</span>
+    </header>
+
+    <main class="contact-container">
+      <!-- Hero -->
+      <section class="contact-hero" aria-labelledby="contact-title">
+        <p class="contact-eyebrow">WE'RE HERE TO LISTEN</p>
+
+        <h1 id="contact-title">
+          Let's Start a
+          <span>Conversation.</span>
+        </h1>
+
+        <p class="contact-hero-description">
+          Have a question, spotted something that needs fixing, or thought of a
+          way to make KalSePadhunga better? Send us a message.
+        </p>
+      </section>
+
+      <!-- Contact reasons -->
+      <section class="contact-reasons" aria-label="Ways to contact us">
+        <article class="contact-reason-card">
+          <span class="contact-reason-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 5.75A1.75 1.75 0 0 1 5.75 4h12.5A1.75 1.75 0 0 1 20 5.75v9.5A1.75 1.75 0 0 1 18.25 17H9l-5 3v-3.5z"></path>
+              <path d="M8 9h8M8 12.5h5"></path>
+            </svg>
+          </span>
+          <h2>General questions</h2>
+          <p>Ask us about the platform, available papers, or how something works.</p>
+        </article>
+
+        <article class="contact-reason-card">
+          <span class="contact-reason-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3.5 21 19H3z"></path>
+              <path d="M12 9v4.5M12 16.5v.1"></path>
+            </svg>
+          </span>
+          <h2>Report a problem</h2>
+          <p>Let us know if a paper link is broken or you notice an error.</p>
+        </article>
+
+        <article class="contact-reason-card">
+          <span class="contact-reason-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v2M12 19v2M3 12h2M19 12h2"></path>
+              <path d="m7.2 7.2 1.4 1.4m6.8 6.8 1.4 1.4m0-9.6-1.4 1.4m-6.8 6.8-1.4 1.4"></path>
+              <circle cx="12" cy="12" r="4"></circle>
+            </svg>
+          </span>
+          <h2>Share an idea</h2>
+          <p>Suggest a feature or improvement that could help students.</p>
+        </article>
+      </section>
+
+      <!-- Contact form -->
+      <section class="contact-form-section" aria-labelledby="contact-form-title">
+        <div class="contact-form-heading">
+          <p class="contact-eyebrow">SEND A MESSAGE</p>
+          <h2 id="contact-form-title">
+            Tell us what's
+            <span>on your mind.</span>
+          </h2>
+          <p>
+            Fill in the details below. We'll use the information only to understand
+            and respond to your message.
+          </p>
+        </div>
+
+        <!-- EmailJS integration will be connected to this form. -->
+        <form class="contact-form" id="contact-form">
+          <div class="contact-form-row">
+            <div class="contact-field">
+              <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                placeholder="Enter your name"
+                autocomplete="name"
+                maxlength="80"
+                required
+              />
+            </div>
+
+            <div class="contact-field">
+              <label for="contact-email">Email address <span class="contact-optional">(optional)</span></label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                maxlength="254"
+              />
+            </div>
+          </div>
+
+          <div class="contact-field">
+            <label for="contact-subject">What is this about? <span aria-hidden="true">*</span></label>
+            <select id="contact-subject" name="subject" required>
+              <option value="" selected disabled>Select a subject</option>
+              <option value="General question">General question</option>
+              <option value="Report a problem">Report a problem</option>
+              <option value="Feature suggestion">Feature suggestion</option>
+              <option value="Feedback">Feedback</option>
+              <option value="Collaboration">Collaboration</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="contact-field">
+            <label for="contact-message">Your message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="7"
+              placeholder="Write your message here..."
+              minlength="10"
+              maxlength="3000"
+              required
+            ></textarea>
+            <span class="contact-field-hint">Please include enough detail so we can understand your message.</span>
+          </div>
+
+          <div class="contact-form-footer">
+            <p class="contact-privacy-note">
+              Please don't include passwords, payment details, or other sensitive
+              personal information.
+            </p>
+
+            <button class="contact-submit" type="submit">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </button>
+          </div>
+
+          <p class="contact-form-status contact-form-status--success"
+            id="form-status"
+            role="status"
+            aria-live="polite"
+            hidden>
+            Message sent successfully!
+          </p>
+        </form>
+      </section>
+
+      <!-- Closing note -->
+      <section class="contact-bottom" aria-label="More about KalSePadhunga">
+        <p>Every useful suggestion helps us make the platform better.</p>
+        <a href="/">Back to KalSePadhunga <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+    
+    <script src="./js/pages/contactPage/contactPage.js"></script>
+
+  </body>
+</html>
