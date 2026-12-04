@@ -1,0 +1,508 @@
+
+/* =========================================
+   PRIVACY PAGE
+========================================= */
+
+.privacy-page {
+  min-height: 100vh;
+  padding: 0 1.25rem 2.5rem;
+  color: var(--text-primary);
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.privacy-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  max-width: 68.75rem;
+  min-height: 4.5rem;
+  margin: 0 auto;
+  padding: 0.75rem 1.1rem;
+
+  background: var(--home-header-bg);
+  border: 1px solid var(--home-header-border);
+  border-radius: 0 0 1.1rem 1.1rem;
+  box-shadow: var(--home-header-shadow);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.privacy-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 2.35rem;
+  height: 2.35rem;
+
+  color: var(--text-primary);
+  background: var(--home-header-button-bg);
+  border: 1px solid var(--home-header-button-border);
+  border-radius: 0.75rem;
+
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.privacy-back:hover {
+  transform: translateX(-2px);
+}
+
+.privacy-back svg {
+  width: 1.2rem;
+  height: 1.2rem;
+
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.privacy-header-brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.privacy-brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 1.8rem;
+  height: 1.8rem;
+
+  color: var(--text-on-primary);
+  background: var(--gradient-main);
+  border-radius: 0.6rem;
+
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.privacy-header-label {
+  justify-self: end;
+  padding: 0.45rem 0.75rem;
+  color: var(--text-secondary);
+  background: var(--background-glass);
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.privacy-container {
+  width: 100%;
+  max-width: 53.125rem;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.privacy-hero {
+  max-width: 43rem;
+  margin: 0 auto;
+  padding: 4.3rem 1rem 2.5rem;
+  text-align: center;
+}
+
+.privacy-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 0 1rem;
+  padding: 0.45rem 0.85rem;
+
+  color: var(--brand-text);
+  background: var(--background-glass);
+  border: 1px solid var(--card-border);
+  border-radius: 2rem;
+
+  font-size: 0.625rem;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.privacy-hero h1 {
+  margin: 0;
+
+  color: var(--text-primary);
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.privacy-hero h1 span {
+  color: var(--brand-text);
+}
+
+.privacy-hero-description {
+  max-width: 38rem;
+  margin: 1rem auto 0;
+
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.privacy-updated {
+  margin: 1.15rem 0 0;
+
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/* =========================================
+   POLICY CONTENT CARD
+========================================= */
+
+.privacy-content {
+  position: relative;
+  overflow: hidden;
+
+  padding: 0.8rem 2rem;
+
+  background: var(--card-background);
+  border: 1px solid var(--card-border);
+  border-radius: 1.35rem;
+  box-shadow: var(--card-shadow);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.privacy-content::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+
+  height: 1px;
+  background: var(--card-inner-highlight);
+
+  pointer-events: none;
+}
+
+/* =========================================
+   POLICY SECTIONS
+========================================= */
+
+.privacy-section {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  gap: 1rem;
+
+  padding: 1.65rem 0;
+
+  border-bottom: 1px solid var(--card-border);
+}
+
+.privacy-section-last {
+  border-bottom: none;
+}
+
+.privacy-section-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 2rem;
+  height: 2rem;
+  margin-top: 0.1rem;
+
+  color: var(--brand-text);
+  background: var(--background-glass);
+  border: 1px solid var(--card-border);
+  border-radius: 0.65rem;
+
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.privacy-section-body {
+  min-width: 0;
+}
+
+.privacy-section-body h2 {
+  margin: 0 0 0.8rem;
+
+  color: var(--text-primary);
+  font-size: 1.125rem;
+  font-weight: 750;
+  line-height: 1.4;
+  letter-spacing: -0.35px;
+}
+
+.privacy-section-body p {
+  margin: 0 0 0.75rem;
+
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.privacy-section-body p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-section-body ul {
+  display: grid;
+  gap: 0.5rem;
+
+  margin: 0.65rem 0 0.9rem;
+  padding-left: 1.2rem;
+
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.75;
+}
+
+.privacy-section-body li {
+  padding-left: 0.15rem;
+}
+
+.privacy-section-body li::marker {
+  color: var(--brand-text);
+}
+
+.privacy-section-body a {
+  color: var(--brand-text);
+  font-weight: 650;
+  text-decoration: none;
+
+  transition: opacity 0.2s ease;
+}
+
+.privacy-section-body a:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+/* =========================================
+   CONTACT LINK
+========================================= */
+
+.privacy-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+
+  color: var(--text-on-primary) !important;
+  background: var(--gradient-btn);
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.privacy-contact-link:hover {
+  transform: translateY(-2px);
+  text-decoration: none !important;
+}
+
+/* =========================================
+   BOTTOM NOTE
+========================================= */
+
+.privacy-bottom {
+  padding: 2.2rem 1rem 0;
+  text-align: center;
+}
+
+.privacy-bottom p {
+  max-width: 34rem;
+  margin: 0 auto 0.85rem;
+
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.privacy-bottom > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+
+  color: var(--brand-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: gap 0.2s ease;
+}
+
+.privacy-bottom > a:hover {
+  gap: 0.65rem;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .privacy-page {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  .privacy-header {
+    min-height: 4.1rem;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .privacy-hero {
+    padding-top: 3.5rem;
+  }
+
+  .privacy-content {
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+  }
+
+  .privacy-section {
+    gap: 0.85rem;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .privacy-page {
+    padding-right: 0.8rem;
+    padding-left: 0.8rem;
+  }
+
+  .privacy-header {
+    min-height: 3.8rem;
+    padding: 0.6rem 0.7rem;
+    border-radius: 0 0 0.9rem 0.9rem;
+  }
+
+  .privacy-back {
+    width: 2.1rem;
+    height: 2.1rem;
+  }
+
+  .privacy-header-brand {
+    gap: 0.4rem;
+    font-size: 0.88rem;
+  }
+
+  .privacy-brand-mark {
+    width: 1.6rem;
+    height: 1.6rem;
+    font-size: 0.85rem;
+  }
+
+  .privacy-header-label {
+    font-size: 0.58rem;
+    letter-spacing: 0.8px;
+  }
+
+  .privacy-hero {
+    padding: 3rem 0.35rem 2rem;
+  }
+
+  .privacy-eyebrow {
+    margin-bottom: 0.85rem;
+    font-size: 0.58rem;
+  }
+
+  .privacy-hero h1 {
+    font-size: clamp(29px, 8vw, 36px);
+    letter-spacing: -1.2px;
+  }
+
+  .privacy-hero-description {
+    margin-top: 0.85rem;
+    font-size: 0.8rem;
+    line-height: 1.75;
+  }
+
+  .privacy-updated {
+    font-size: 0.66rem;
+  }
+
+  .privacy-content {
+    padding: 0.45rem 1rem;
+    border-radius: 1rem;
+  }
+
+  .privacy-section {
+    grid-template-columns: 1.8rem minmax(0, 1fr);
+    gap: 0.7rem;
+    padding: 1.3rem 0;
+  }
+
+  .privacy-section-number {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.55rem;
+    font-size: 0.62rem;
+  }
+
+  .privacy-section-body h2 {
+    margin-bottom: 0.65rem;
+    font-size: 1rem;
+  }
+
+  .privacy-section-body p,
+  .privacy-section-body ul {
+    font-size: 0.8rem;
+    line-height: 1.75;
+  }
+
+  .privacy-section-body ul {
+    padding-left: 1rem;
+  }
+
+  .privacy-contact-link {
+    padding: 0.7rem 0.85rem;
+    font-size: 0.75rem;
+  }
+
+  .privacy-bottom {
+    padding-top: 1.8rem;
+  }
+
+  .privacy-bottom p {
+    font-size: 0.74rem;
+  }
+}
