@@ -434,6 +434,7 @@ function createPaperCard(paper) {
 }
 
 
+
 /* ------------------------------------------------------------
     DISPLAY RESULTS
 ------------------------------------------------------------ */
@@ -441,6 +442,7 @@ function createPaperCard(paper) {
 function displayResults(papers) {
 
     resultsContainer.innerHTML = "";
+
 
     // Checking if papers are available
     if (!Array.isArray(papers) || papers.length === 0) {
@@ -453,32 +455,100 @@ function displayResults(papers) {
         resultsSubtitle.textContent = "Try changing your search filters.";
 
         return;
+
     }
+
 
     // Sort newest year first without mutating original array
     const sortedPapers = [...papers].sort(
         (a, b) => Number(b.year) - Number(a.year)
     );
 
+
     const fragment = document.createDocumentFragment();
 
-    sortedPapers.forEach(paper => {
+
+    // Determine advertisement position
+    // 1–3 papers: after the last paper
+    // 4+ papers: after the third paper
+    const adPosition = Math.min(2, sortedPapers.length - 1);
+
+
+    sortedPapers.forEach((paper, index) => {
 
         const card = createPaperCard(paper);
 
         fragment.appendChild(card);
 
+
+        // Showing advertisement at the selected position
+        if (index === adPosition) {
+
+            // Advertisement wrapper
+            const adWrapper = document.createElement("div");
+
+            adWrapper.className = "study-ad-slot";
+
+
+            // Advertisement label
+            const adLabel = document.createElement("p");
+
+            adLabel.className = "study-ad-label";
+
+            adLabel.textContent = "Advertisement";
+
+
+            // Advertisement container
+            const adContainer = document.createElement("div");
+
+            adContainer.id = "container-c86b7ee32259c541c9d0bd82f32f38df";
+
+
+            adWrapper.append(adLabel, adContainer);
+
+
+            // Adsterra banner configuration
+            window.atOptions = {
+                key: "486a812c6d11de669897314aeb12c49a",
+                format: "iframe",
+                height: 250,
+                width: 300,
+                params: {}
+            };
+
+
+            // Loading Adsterra script
+            const adScript = document.createElement("script");
+
+            adScript.setAttribute("data-cfasync", "false");
+
+            adScript.src =
+                "https://bauval.org/22/486a812c6d11de669897314aeb12c49a";
+
+
+            adWrapper.appendChild(adScript);
+
+
+            // Adding advertisement to results
+            fragment.appendChild(adWrapper);
+
+        }
+
     });
+
 
     resultsContainer.appendChild(fragment);
 
+
     resultsCount.textContent =
         `${sortedPapers.length} ${sortedPapers.length === 1 ? "paper" : "papers"}`;
+
 
     resultsSubtitle.textContent =
         "Question papers matching your search.";
 
 }
+
 
 
 /* ------------------------------------------------------------
