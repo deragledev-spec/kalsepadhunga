@@ -269,28 +269,88 @@
 
                         </div>
 
-                        <!-- ads section -->
+                       
+                        <!-- ADS SECTION -->
                         <section class="ad-section" aria-label="Advertisement">
-
-                          <div class="ad-section__header">
-                            <span class="ad-section__label">ADVERTISEMENT</span>
-                            <span class="ad-section__line"></span>
-                          </div>
                         
-                          <div class="ad-section__content">
+                            <div class="ad-section__header">
+                                <span class="ad-section__label">ADVERTISEMENT</span>
+                                <span class="ad-section__line"></span>
+                            </div>
                         
-                            <script
-                              async
-                              fetchpriority="high"
-                              data-cfasync="false"
-                              src="https://bauval.org/21/c86b7ee32259c541c9d0bd82f32f38df">
-                            </script>
+                            <div class="ad-section__content" id="responsive-ad-container">
                         
-                            <div id="container-c86b7ee32259c541c9d0bd82f32f38df"></div>
-                        
-                          </div>
+                            </div>
                         
                         </section>
+                        
+                        
+                        <script>
+                        (function () {
+                        
+                            const adContainer = document.getElementById(
+                                "responsive-ad-container"
+                            );
+                        
+                            if (!adContainer) return;
+                        
+                        
+                            // Viewport width condition
+                            if (window.innerWidth <= 350) {
+                        
+                                // --------------------------------
+                                // MOBILE: 320x50 BANNER AD
+                                // --------------------------------
+                        
+                                window.atOptions = {
+                                    key: "40645a194fa7786cbd401a99356214e0",
+                                    format: "iframe",
+                                    height: 50,
+                                    width: 320,
+                                    params: {}
+                                };
+                        
+                                const bannerScript = document.createElement("script");
+                        
+                                bannerScript.setAttribute("data-cfasync", "false");
+                        
+                                bannerScript.src =
+                                    "https://bauval.org/22/40645a194fa7786cbd401a99356214e0";
+                        
+                                adContainer.appendChild(bannerScript);
+                        
+                            } else {
+                        
+                                // --------------------------------
+                                // DESKTOP / WIDE MOBILE: NATIVE AD
+                                // --------------------------------
+                        
+                                const nativeContainer = document.createElement("div");
+                        
+                                nativeContainer.id =
+                                    "container-c86b7ee32259c541c9d0bd82f32f38df";
+                        
+                                adContainer.appendChild(nativeContainer);
+                        
+                        
+                                const nativeScript = document.createElement("script");
+                        
+                                nativeScript.async = true;
+                        
+                                nativeScript.setAttribute("fetchpriority", "high");
+                        
+                                nativeScript.setAttribute("data-cfasync", "false");
+                        
+                                nativeScript.src =
+                                    "https://bauval.org/21/c86b7ee32259c541c9d0bd82f32f38df";
+                        
+                                adContainer.appendChild(nativeScript);
+                        
+                            }
+                        
+                        })();
+                        </script>
+
 
                         <!-- Finder -->
                         <section class="finder-card" aria-labelledby="finderTitle">
