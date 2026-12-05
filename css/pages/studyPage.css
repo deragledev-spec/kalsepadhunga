@@ -1,3 +1,94 @@
+/* ============================================================
+   KALSEPADHUNGA — NATIVE ADVERTISEMENT
+============================================================ */
+
+.ad-section {
+  width: 100%;
+  max-width: 900px;
+  margin: 20px auto 26px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* AD HEADER */
+
+.ad-section__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.ad-section__label {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  color: var(--text-secondary, #89839a);
+  opacity: 0.8;
+}
+
+.ad-section__line {
+  height: 1px;
+  flex: 1;
+  background: var(--border-color, rgba(150, 130, 190, 0.2));
+}
+
+/* AD CONTENT */
+
+.ad-section__content {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px;
+
+  border: 1px solid var(--border-color, rgba(150, 130, 190, 0.2));
+  border-radius: 14px;
+
+  background: var(--card-bg, rgba(255, 255, 255, 0.45));
+
+  overflow: hidden;
+}
+
+/* AD NETWORK CONTAINER */
+
+.ad-section #container-c86b7ee32259c541c9d0bd82f32f38df {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .ad-section {
+    margin: 15px auto 20px;
+  }
+
+  .ad-section__content {
+    padding: 8px;
+    border-radius: 11px;
+  }
+
+  .ad-section__label {
+    font-size: 9px;
+  }
+
+}
+
+/* DARK THEME */
+
+[data-theme="dark"] .ad-section__content {
+  background: var(--card-bg, rgba(30, 25, 45, 0.7));
+}
+
+
+
 /* =========================================================
    MAIN PAGE
 ========================================================= */
