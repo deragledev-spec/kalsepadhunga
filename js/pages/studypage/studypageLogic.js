@@ -481,58 +481,58 @@ function displayResults(papers) {
         fragment.appendChild(card);
 
 
-        // Showing advertisement at the selected position
-        if (index === adPosition) {
+        // // Showing advertisement at the selected position
+        // if (index === adPosition) {
 
-            // Advertisement wrapper
-            const adWrapper = document.createElement("div");
+        //     // Advertisement wrapper
+        //     const adWrapper = document.createElement("div");
 
-            adWrapper.className = "study-ad-slot";
-
-
-            // Advertisement label
-            const adLabel = document.createElement("p");
-
-            adLabel.className = "study-ad-label";
-
-            adLabel.textContent = "Advertisement";
+        //     adWrapper.className = "study-ad-slot";
 
 
-            // Advertisement container
-            const adContainer = document.createElement("div");
+        //     // Advertisement label
+        //     const adLabel = document.createElement("p");
 
-            adContainer.id = "container-c86b7ee32259c541c9d0bd82f32f38df";
+        //     adLabel.className = "study-ad-label";
 
-
-            adWrapper.append(adLabel, adContainer);
-
-
-            // Adsterra banner configuration
-            window.atOptions = {
-                key: "486a812c6d11de669897314aeb12c49a",
-                format: "iframe",
-                height: 250,
-                width: 300,
-                params: {}
-            };
+        //     adLabel.textContent = "Advertisement";
 
 
-            // Loading Adsterra script
-            const adScript = document.createElement("script");
+        //     // Advertisement container
+        //     const adContainer = document.createElement("div");
 
-            adScript.setAttribute("data-cfasync", "false");
-
-            adScript.src =
-                "https://bauval.org/22/486a812c6d11de669897314aeb12c49a";
+        //     adContainer.id = "container-c86b7ee32259c541c9d0bd82f32f38df";
 
 
-            adWrapper.appendChild(adScript);
+        //     adWrapper.append(adLabel, adContainer);
 
 
-            // Adding advertisement to results
-            fragment.appendChild(adWrapper);
+        //     // Adsterra banner configuration
+        //     window.atOptions = {
+        //         key: "486a812c6d11de669897314aeb12c49a",
+        //         format: "iframe",
+        //         height: 250,
+        //         width: 300,
+        //         params: {}
+        //     };
 
-        }
+
+        //     // Loading Adsterra script
+        //     const adScript = document.createElement("script");
+
+        //     adScript.setAttribute("data-cfasync", "false");
+
+        //     adScript.src =
+        //         "https://bauval.org/22/486a812c6d11de669897314aeb12c49a";
+
+
+        //     adWrapper.appendChild(adScript);
+
+
+        //     // Adding advertisement to results
+        //     fragment.appendChild(adWrapper);
+
+        // }
 
     });
 
